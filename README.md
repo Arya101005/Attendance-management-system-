@@ -13,7 +13,7 @@ The Attendance Management System is a software application designed to efficient
 
 ## Technologies Used
 - Frontend: HTML, CSS, JavaScript
-- Backend: Python / Java / PHP / Node.js
+- Backend: Python / Java / Node.js
 - Database: MySQL / SQLite / MongoDB
 
 ## Modules
